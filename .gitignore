@@ -1,0 +1,12 @@
+# keep helper files out
+.DS_Store
+# runtime caches
+node_modules/
+dist/
+cache/
+# environment artifacts
+.env
+# persistence logs
+npm-debug.log
+# repo helpers
+AGENTS.md
