@@ -1,0 +1,13 @@
+{
+  "name": "lanternlink-guard",
+  "version": "0.1.0",
+  "description": "A personal clean-URL shortener with sanitizer-first workflow.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "node --loader ts-node/esm tests/urlCleaner.test.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.0.0"
+  }
+}
